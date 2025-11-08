@@ -1,8 +1,24 @@
+# Configure Username and password 
+A bunch of command lines for setting up usarname, password, and email for the github account, globally.
+
+The following commands will set the username and email for the your commits.
+```
+git config --global user.name "Mona Lisa"
+git config --global user.email "mona.lisa@polito.it"
+```
+
+Instead, for caching the password (since programmers are lazy and we do not want to type too many times the password).
+```
+git config --global credential.helper cache
+git config --global credential.helper 'cache --timeout=3600'
+```
+It will cache the password for 1 hour.
+If you want to set up those configuration for a given repository instead of using --global, you can just use --local
+
+Note: you can also configure SSH keys (but that's another story).
+
+
 # Configure Git to use a proxy (aka. access to external world) for servers under the VPN 
-
-## In Detail
-
-### Configure the proxy 
 
 You can configure these globally in your user `~/.gitconfig` file using the `--global` switch, or local to a repository in its `.git/config` file.
 
@@ -96,23 +112,4 @@ git config --global --unset http.sslVerify
 git config --global --unset http.https://domain.com.sslVerify
 
 ```
-
-# Configure Username and password 
-A bunch of command lines for setting up usarname, password, and email for the github account, globally.
-
-The following commands will set the username and email for the your commits.
-```
-git config --global user.name "Mona Lisa"
-git config --global user.email "mona.lisa@polito.it"
-```
-
-Instead, for caching the password (since programmers are lazy and we do not want to type too many times the password).
-```
-git config --global credential.helper cache
-git config --global credential.helper 'cache --timeout=3600'
-```
-It will cache the password for 1 hour.
-If you want to set up those configuration for a given repository instead of using --global, you can just use --local
-
-Note: you can also configure SSH keys (but that's another story).
 
