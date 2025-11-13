@@ -16,8 +16,10 @@ Monitoring and regulating the user's disk usage as we have seen has been proven 
 
 In addition to disk usage, the login banner reports key system/resource indicators so you can self-regulate your footprint in shared environments:
 
-- Your current CPU usage (user-level utilization)
+- The current CPU usage in the last 15 minutes
 - Total system RAM usage and swap usage
 - System temperature (to help spot thermal stress)
+- Your footprint on the hard disks
+- The machine's info and uptime
 
 Treat these as guidance to avoid overloading shared servers and to spot when your jobs might be causing contention.
