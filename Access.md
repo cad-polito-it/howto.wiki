@@ -44,3 +44,13 @@ To change your server password after you log in:
 ```bash
 passwd
 ```
+
+## X2Go Login Errors 
+In case you encounter in X2GO logins errors, and you are able to connect to the remote machine via SSH.
+You must clean your X2GO related folder:
+```bash
+rm -rf ~/.x2go
+rm -rf /tmp/.x2go-${USER}
+```
+
+It is also advised that you kill all your processes.
